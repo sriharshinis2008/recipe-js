@@ -8,33 +8,41 @@
 </head>
 <body>
 
-  <header>
-    <h1>🍳 RecipeJS</h1>
-    <p>Your Functional Cooking Companion</p>
-  </header>
+<header>
+  <h1>RecipeJS</h1>
+  <div class="search-container">
+    <input type="text" id="search-input" placeholder="Search recipes..." />
+    <button id="clear-search">✕</button>
+  </div>
+</header>
 
-  <main>
+<main>
 
-    <!-- Controls -->
-    <div class="controls">
-      <div class="filter-group">
-        <button data-filter="all" class="active">All</button>
-        <button data-filter="easy">Easy</button>
-        <button data-filter="medium">Medium</button>
-        <button data-filter="hard">Hard</button>
-        <button data-filter="quick">Quick</button>
-      </div>
+  <div class="controls">
 
-      <div class="sort-group">
-        <button data-sort="none" class="active">Default</button>
-        <button data-sort="name">Name (A-Z)</button>
-        <button data-sort="time">Time</button>
-      </div>
+    <div class="filter-group">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="easy">Easy</button>
+      <button data-filter="medium">Medium</button>
+      <button data-filter="hard">Hard</button>
+      <button data-filter="quick">Quick (&lt; 30m)</button>
+      <button data-filter="favorites">Favorites</button>
     </div>
 
-    <div id="recipe-container"></div>
-  </main>
+    <div class="sort-group">
+      <button data-sort="none" class="active">Default</button>
+      <button data-sort="name">Name (A–Z)</button>
+      <button data-sort="time">Time</button>
+    </div>
 
-  <script src="app.js"></script>
+  </div>
+
+  <p id="recipe-counter"></p>
+
+  <div id="recipe-container"></div>
+
+</main>
+
+<script src="app.js"></script>
 </body>
 </html>

@@ -111,3 +111,47 @@ ol {
 .step-level-2 {
   margin-left: 2rem;
 }
+
+.search-container {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+#search-input {
+  padding: 8px;
+  width: 250px;
+}
+
+#clear-search {
+  display: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.recipe-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.favorite-btn {
+  cursor: pointer;
+  font-size: 20px;
+  background: none;
+  border: none;
+}
+
+.favorite-btn.active {
+  color: red;
+}
+
+.steps-container,
+.ingredients-container {
+  display: none;
+  margin-top: 10px;
+}
+
+.visible {
+  display: block;
+}
